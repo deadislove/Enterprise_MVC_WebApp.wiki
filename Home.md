@@ -1,0 +1,20 @@
+# Welcome to the Enterprise_MVC_WebApp wiki
+>If you like my blog and Github, please donate to me and let me have the power to write the next article.
+
+> [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/F1F82YR41)
+## Developed environment
+> Complier: Visual Studio 2017 \
+> OS: Windows 10 \
+> Framewrok: .NET framework 4.8 & .Net Core 2.8 framework \
+> Running environment: Windows server/ IIS 10
+
+## Catalog 
++ .NET MVC Part
+  - [Building MVC pattern project by Visual Studio 2017 ( ASP.Net framework Part )](https://davidskyspace.com/building-mvc-pattern-project-by-visual-studio-2017-asp-net-framework-part/)
+  - [Aspect-oriented programming in .NET MVC](https://davidskyspace.com/aspect-oriented-programming-in-net-mvc/)
++ .NET Core Part
+  - [Building MVC pattern project by Visual Studio 2017 ( ASP.Net Core Part )](https://davidskyspace.com/building-mvc-pattern-project-by-visual-studio-2017-asp-net-core-part/)
+  - [Aspect-oriented programming in .NET Core](https://davidskyspace.com/aspect-oriented-programming-in-net-core/)
+
+## Reference
+Blog link: [David Sky Space](https://davidskyspace.com/)
