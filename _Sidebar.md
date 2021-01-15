@@ -1,6 +1,7 @@
 # Contents
 ## Introduction
 [Abstract](https://github.com/deadislove/Enterprise_MVC_WebApp/wiki/Abstract)
+\
 [About](#)
 ## Environment
 * [Windows 10](https://github.com/deadislove/Enterprise_MVC_WebApp/wiki/Environment_Win)
@@ -16,5 +17,6 @@
 + [History](https://github.com/deadislove/Enterprise_MVC_WebApp/wiki/DotNET_MVC_OlderPost)
 ## .NET Core
 + News
-+ History
+  - NA
++ [History](https://github.com/deadislove/Enterprise_MVC_WebApp/wiki/DotNET_Core_OlderPost)
 ## Reference
