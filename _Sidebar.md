@@ -1,6 +1,6 @@
 # Contents
 ## Introduction
-[Abstract](#)
+[Abstract](https://github.com/deadislove/Enterprise_MVC_WebApp/wiki/Abstract)
 ## Environment
 * [Windows 10](#)
 * [Mac](#)
