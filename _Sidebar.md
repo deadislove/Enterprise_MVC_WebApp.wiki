@@ -24,3 +24,4 @@
   - [CRUD – Transaction Behavior in Entity Framework Core](https://davidskyspace.com/crud-transaction-behavior-in-entity-framework-core/)
 + [History](#)
 ## Reference
+* [David Weblog](https://davidskyspace.com/)
