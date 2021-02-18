@@ -3,6 +3,9 @@
 
 > [![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/F1F82YR41)
 ## Developed environment
+### .NET 5 project environment
+> Waiting....
+### .NET Core 2.8 & .NET 4.8 project environment
 > Complier: Visual Studio 2017 \
 > OS: Windows 10 \
 > Framewrok: .NET framework 4.8 & .Net Core 2.8 framework \
