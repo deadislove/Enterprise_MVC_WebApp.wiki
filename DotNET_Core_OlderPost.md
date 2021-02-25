@@ -6,3 +6,4 @@
 * [Aspect-oriented programming in .NET Core](https://davidskyspace.com/aspect-oriented-programming-in-net-core/)
 * [Generic Type in Repository - .NET Core Part](https://davidskyspace.com/generic-type-in-repository-net-core-part/)
 * [Creational Patterns - Abstract Factory](https://davidskyspace.com/creational-patterns-abstract-factory/)
+* [Creational Patterns – Builder](https://davidskyspace.com/creational-patterns-builder/)
