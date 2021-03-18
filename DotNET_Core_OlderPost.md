@@ -9,3 +9,4 @@
 * [Creational Patterns – Builder](https://davidskyspace.com/creational-patterns-builder/)
 * [Creational Patterns - Factory Method](https://davidskyspace.com/creational-patterns-factory-method/)
 * [Creational Patterns – Object Pool](davidskyspace.com/creational-patterns-object-pool/)
+* [Creational Patterns - Prototype](https://davidskyspace.com/creational-patterns-prototype/)
