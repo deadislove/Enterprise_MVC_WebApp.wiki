@@ -10,3 +10,4 @@
 * [Creational Patterns - Factory Method](https://davidskyspace.com/creational-patterns-factory-method/)
 * [Creational Patterns – Object Pool](davidskyspace.com/creational-patterns-object-pool/)
 * [Creational Patterns - Prototype](https://davidskyspace.com/creational-patterns-prototype/)
+* [Creational Patterns – Singleton](https://davidskyspace.com/creational-patterns-singleton/)
