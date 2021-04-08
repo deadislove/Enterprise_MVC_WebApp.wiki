@@ -11,3 +11,4 @@
 * [Creational Patterns – Object Pool](davidskyspace.com/creational-patterns-object-pool/)
 * [Creational Patterns - Prototype](https://davidskyspace.com/creational-patterns-prototype/)
 * [Creational Patterns – Singleton](https://davidskyspace.com/creational-patterns-singleton/)
+* [Structural Patterns – Adapter](https://davidskyspace.com/structural-patterns-adapter/)
