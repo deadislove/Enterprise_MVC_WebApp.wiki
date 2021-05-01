@@ -13,3 +13,4 @@
 * [Creational Patterns – Singleton](https://davidskyspace.com/creational-patterns-singleton/)
 * [Structural Patterns – Adapter](https://davidskyspace.com/structural-patterns-adapter/)
 * [Structural Patterns – Bridge](https://davidskyspace.com/structural-patterns-bridge/)
+* [Structural Patterns - Composite](https://davidskyspace.com/structural-patterns-composite/)
