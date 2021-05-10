@@ -14,3 +14,4 @@
 * [Structural Patterns – Adapter](https://davidskyspace.com/structural-patterns-adapter/)
 * [Structural Patterns – Bridge](https://davidskyspace.com/structural-patterns-bridge/)
 * [Structural Patterns - Composite](https://davidskyspace.com/structural-patterns-composite/)
+* [Structural Patterns - Decorator](https://davidskyspace.com/structural-patterns-decorator/)
