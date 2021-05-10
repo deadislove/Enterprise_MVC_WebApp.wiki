@@ -29,6 +29,7 @@
   - [Structural Patterns – Adapter](https://davidskyspace.com/structural-patterns-adapter/)
   - [Structural Patterns – Bridge](https://davidskyspace.com/structural-patterns-bridge/)
   - [Structural Patterns - Composite](https://davidskyspace.com/structural-patterns-composite/)
+  - [Structural Patterns - Decorator](https://davidskyspace.com/structural-patterns-decorator/)
 
 + Other
   - [CRUD – Transaction Behavior in Entity Framework Core](https://davidskyspace.com/crud-transaction-behavior-in-entity-framework-core/)
