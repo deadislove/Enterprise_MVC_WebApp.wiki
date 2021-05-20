@@ -15,3 +15,4 @@
 * [Structural Patterns – Bridge](https://davidskyspace.com/structural-patterns-bridge/)
 * [Structural Patterns - Composite](https://davidskyspace.com/structural-patterns-composite/)
 * [Structural Patterns - Decorator](https://davidskyspace.com/structural-patterns-decorator/)
+* [Structural Patterns - Facade](https://davidskyspace.com/structural-patterns-facade/)
