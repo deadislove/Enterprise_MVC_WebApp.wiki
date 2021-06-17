@@ -17,3 +17,4 @@
 * [Structural Patterns - Decorator](https://davidskyspace.com/structural-patterns-decorator/)
 * [Structural Patterns - Flyweight](https://davidskyspace.com/structural-patterns-flyweight/)
 * [Structural Patterns - Facade](https://davidskyspace.com/structural-patterns-facade/)
+* [Structural Patterns - Private class data](https://davidskyspace.com/structural-patterns-private-class-data/)
