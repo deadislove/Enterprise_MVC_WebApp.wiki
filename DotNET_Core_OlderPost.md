@@ -15,6 +15,7 @@
 * [Structural Patterns - Bridge](https://davidskyspace.com/structural-patterns-bridge/)
 * [Structural Patterns - Composite](https://davidskyspace.com/structural-patterns-composite/)
 * [Structural Patterns - Decorator](https://davidskyspace.com/structural-patterns-decorator/)
+* [Structural Patterns - Filter/Criteria](https://davidskyspace.com/structural-patterns-filter-criteria/)
 * [Structural Patterns - Flyweight](https://davidskyspace.com/structural-patterns-flyweight/)
 * [Structural Patterns - Facade](https://davidskyspace.com/structural-patterns-facade/)
 * [Structural Patterns - Private class data](https://davidskyspace.com/structural-patterns-private-class-data/)
