@@ -20,3 +20,4 @@
 * [Structural Patterns - Private class data](https://davidskyspace.com/structural-patterns-private-class-data/)
 * [Structural Patterns - Proxy](https://davidskyspace.com/structural-patterns-proxy/)
 * [Structural Patterns - Filter/Criteria](https://davidskyspace.com/structural-patterns-filter-criteria/)
+* [Behavioral Patterns - Chain of Responsibility](https://davidskyspace.com/behavioral-patterns-chain-of-responsibility/)
