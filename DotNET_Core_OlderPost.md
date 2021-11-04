@@ -24,3 +24,4 @@
 * [Behavioral Patterns - Command](https://davidskyspace.com/behavioral-patterns-command/)
 * [Behavioral Patterns - Interpreter](https://davidskyspace.com/behavioral-patterns-interpreter/)
 * [Behavioral Patterns - Iterator](https://davidskyspace.com/behavioral-patterns-iterator/)
+* [Behavioral Patterns - Mediator ](https://davidskyspace.com/behavioral-patterns-mediator/)
