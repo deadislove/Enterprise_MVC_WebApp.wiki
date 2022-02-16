@@ -45,6 +45,7 @@
   - [Behavioral Patterns – Observer](https://davidskyspace.com/behavioral-patterns-observer/)
   - [Behavioral Patterns – State](https://davidskyspace.com/behavioral-patterns-state/)
   - [Behavioral Patterns – Strategy](https://davidskyspace.com/behavioral-patterns-strategy/)
+  - [Behavioral Patterns – Template method](https://davidskyspace.com/behavioral-patterns-template-method/)
 
 + Other
   - [CRUD – Transaction Behavior in Entity Framework Core](https://davidskyspace.com/crud-transaction-behavior-in-entity-framework-core/)
